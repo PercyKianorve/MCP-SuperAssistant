@@ -343,3 +343,13 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=srbhptl39/MCP-SuperAssistant&type=Date)](https://www.star-history.com/#srbhptl39/MCP-SuperAssistant&Date)
+
+
+## 🚀 Self-host
+You can deploy this project on your own infrastructure.
+Commercial self-host is allowed under license terms.
+## 💬 Discussion
+Deployment questions → Discussions; Bugs → Issues
+## 📄 License
+![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)
+[Apache-2.0](https://apache.org/licenses/LICENSE-2.0)
